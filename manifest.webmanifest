@@ -1,0 +1,25 @@
+{
+  "name": "Glass & Tre AS",
+  "short_name": "Glass & Tre",
+  "description": "Glass & Tre AS er en snekkerbedrift i Os. Fortell oss hva du trenger hjelp til, så går vi gjennom jobben sammen med deg.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1f3b2f",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
